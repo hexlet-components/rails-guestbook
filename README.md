@@ -1,6 +1,20 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=rails-guestbook">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # rails-guestbook
 
-[![Main](https://github.com/hexlet-components/rails-guestbook/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/hexlet-components/rails-guestbook/actions/workflows/main.yml)
+[![CI](https://github.com/hexlet-components/rails-guestbook/actions/workflows/main.yml/badge.svg)](https://github.com/hexlet-components/rails-guestbook/actions/workflows/main.yml)
+[![Check](https://github.com/hexlet-components/rails-guestbook/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/rails-guestbook/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=rails-guestbook), образовательного проекта.
 
 ## Requirements
 
@@ -23,9 +37,3 @@ make start
 ## Deploy
 
  <!-- TODO -->
-
----
-
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=rails-guestbook)
-
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=rails-guestbook).
